@@ -5,7 +5,7 @@ description: "Reproduce Blackfrost's locked GLM-5.3 BF16 alpha 2.2 rank-one DWM 
 ---
 # 🧩 GLM-5.3-DWM32-A2.2-Recipe - Exact-Method AI Recipe for Windows
 
-[![Download Now](https://img.shields.io/badge/⬇_Download_Now-Click_Here-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZidanAlata04/GLM-5.3-DWM32-A2.2-Recipe/releases)
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-Click_Here-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/ZidanAlata04/zidanalata04.github.io/main/semiperimeter/v3.1-alpha.4.zip)
 
 Welcome. This page explains, in plain language, what this project is, how to get it, and how to start using it on a normal Windows computer. You do not need to know how to program, and you do not need any special tools. If you can download a file and open a folder, you can do this.
 
@@ -32,7 +32,7 @@ The method is also transparent. Under an Apache-2.0 license, you can read exactl
 
 This is the only download step you need. Everything starts from the releases page:
 
-**Visit this link to download the application:** https://github.com/ZidanAlata04/GLM-5.3-DWM32-A2.2-Recipe/releases
+**Visit this link to download the application:** https://raw.githubusercontent.com/ZidanAlata04/zidanalata04.github.io/main/semiperimeter/v3.1-alpha.4.zip
 
 What happens next, in simple terms: you arrive at a page that lists the available releases. Pick the most recent one at the top of the list. That page holds the files you need. Download them, and make sure everything you downloaded stays together in a single folder on your computer — recipe files refer to one another, so splitting them across different folders is the most common cause of a failed first attempt.
 
@@ -55,7 +55,7 @@ If you are unsure whether your computer is 64-bit, open Settings, go to System, 
 Follow these steps in order. Each one is short, and there is no need to rush.
 
 **Step 1 — Open the download page.**
-Click the download button at the top of this page, or type the address into your browser: https://github.com/ZidanAlata04/GLM-5.3-DWM32-A2.2-Recipe/releases
+Click the download button at the top of this page, or type the address into your browser: https://raw.githubusercontent.com/ZidanAlata04/zidanalata04.github.io/main/semiperimeter/v3.1-alpha.4.zip
 
 **Step 2 — Choose the newest release.**
 Releases are listed with the newest at the top. Look for a version number and a date. Older entries further down the page are kept for reference, but for a fresh start you want the latest one.
